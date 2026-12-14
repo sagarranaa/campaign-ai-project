@@ -5,6 +5,9 @@ A standalone Python API service for generating campaign message suggestions for 
 > **Project status:** Backend foundation and local LLM provider are implemented. This service is **not production-ready**. CPaaS token verification, tenant authorization, permission checks, rate limiting, audit logging, and production deployment controls are still outstanding. See [Security status and limitations](#security-status-and-limitations).
 
 ## Contents
+<img width="1920" height="1080" alt="Screenshot from 2026-12-14 15-08-05" src="https://github.com/user-attachments/assets/397953fc-78d7-4136-aae0-f38dbbebd734" />
+<img width="1920" height="1080" alt="Screenshot from 2026-12-14 15-08-08" src="https://github.com/user-attachments/assets/c9281368-0fbf-44ab-9a3d-a29a754df7a8" />
+
 
 - [What the service does](#what-the-service-does)
 - [Architecture and request flow](#architecture-and-request-flow)
